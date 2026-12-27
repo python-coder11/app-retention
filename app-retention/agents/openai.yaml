@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Retention"
+  short_description: "Review six stages of repeat use and design a test"
+  default_prompt: "Use $app-retention to audit my app’s first and returning visits and prioritize one experiment."
